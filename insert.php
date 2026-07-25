@@ -7,9 +7,9 @@ if ($conn->connect_error) {
     die("Connection failed: " . $conn->connect_error);
 }
 
-$disease = $_GET['disease'];
-$status = $_GET['status'];
-$confidence = $_GET['confidence'];
+$disease = $conn->real_escape_string($_GET['disease']);
+$status = $conn->real_escape_string($_GET['status']);
+$confidence = $conn->real_escape_string($_GET['confidence']);
 
 $sql = "INSERT INTO plant_disease (disease_name,status,confidence)
         VALUES ('$disease','$status','$confidence')";

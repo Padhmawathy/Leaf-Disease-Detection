@@ -48,7 +48,7 @@ void left() {
   digitalWrite(RELAY_STOP, HIGH);
 }
 
-void rihgt() {
+void right() {
   digitalWrite(RELAY_FORWARD, LOW);
   digitalWrite(RELAY_LEFT, HIGH);
   digitalWrite(RELAY_RIGHT, HIGH);
