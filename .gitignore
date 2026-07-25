@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite
+.ipynb_checkpoints/
+.env
+venv/
+.venv/
+leaf/
